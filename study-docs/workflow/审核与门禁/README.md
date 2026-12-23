@@ -3,6 +3,8 @@
 依据 [director-gates.md](file:///workspace/.claude/docs/director-gates.md)、[hooks-reference.md](file:///workspace/.claude/docs/hooks-reference.md)、[gate-check/SKILL.md](file:///workspace/.claude/skills/gate-check/SKILL.md)、[COLLABORATIVE-DESIGN-PRINCIPLE.md](file:///workspace/docs/COLLABORATIVE-DESIGN-PRINCIPLE.md) 和 [7阶段逐阶指南](file:///workspace/study-docs/workflow/7阶段逐阶指南.md) 整理。
 
 > **给初学者的阅读方式**：这篇是**地图**，不是教科书。第 0–3 节建立总框架（第一次读，读完这三节就够了）；第 4–8 节把五种机制逐个拆开讲；第 9 节把背后的项目管理和工程化经验翻译成大白话；第 10 节是**后续索引**——以后想深入哪一块，按索引去找源文件和配套文档，逐步吸收，不必一次读完。每节末尾的"深入入口"就是为这个准备的。
+>
+> **配套分篇**：[01-全流程统一审核时间线](file:///workspace/study-docs/workflow/审核与门禁/01-全流程统一审核时间线.md) —— 把技能审和智能体审统一成"审查点"，从项目开始到结束按顺序逐点走一遍，外加移植到简化流程的指南。本篇按**机制**分块讲，那篇按**时间顺序**讲，互为表里。
 
 ---
 
@@ -619,4 +621,4 @@ Question（提问澄清）→ Options（给选项）→ Decision（用户选）�
 
 ---
 
-*本文档为 study-docs/workflow/审核与门禁/ 目录的总索引；后续如需就某一机制写专题深挖，可直接在本目录下增加分篇文档，并回链本文。*
+*本文档为 study-docs/workflow/审核与门禁/ 目录的总索引（按机制分块）；分篇之一：[01-全流程统一审核时间线](file:///workspace/study-docs/workflow/审核与门禁/01-全流程统一审核时间线.md)（按时间顺序统一走一遍 + 移植指南）。后续如需就某一机制写专题深挖，可在本目录下继续增加分篇文档，并回链本文。*
